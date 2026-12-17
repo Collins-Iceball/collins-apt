@@ -5,7 +5,7 @@ Origin: CollinS
 Label: CollinS
 Suite: stable
 Codename: stable
-Date: Thu, 17 Dec 2026 08:53:27 UTC
+Date: Thu, 17 Dec 2026 17:49:36 UTC
 Architectures: amd64
 Components: main
 Description: CollinS updates for Debian 13 (trixie)
@@ -26,17 +26,17 @@ SHA256:
  53c4e090358c56b02d8503c81cc5f140290b137af2b9357bbc16188d2987b6ee 135 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEuFEN/pHHvsaihC9tsTCxWQP0jVkFAmsjoxAACgkQsTCxWQP0
-jVmGKQ/+Py2E5ZyLsVHYGemxldtGmm3gXLFxBn/o0AgdqDsAxi1N++doCVePrJei
-QVQ63JJUC1il2U8ddKiuPf4prREr46/8Ck4Ck5EQsoRYSgmtFUue5FoyRPfMWETN
-xspAKzNNCQcsnzLya/ZDaDXlP6VXJyy3d9N9u96wfjDQ+bpaMbfehPUcAwSVl87f
-bzP5gA1RtS7iaTJLjkfTL4ZqAoG7fiqbO7IGr7uOUsBK1dF/qBHS5Qd/GNK1gjhB
-L+0iJTZ3piXWeEIeSMzpiiiM7lRe0FBM1G4hvE5Lz0c7zkdxO00XfjzpEk4TOHlc
-xXOJytM7O+ueENugPcez4GOqvf267fkdNRMGxjP4JFvFdFOE9wy0FRfDRdInw7O2
-EQOLWoyd5Ye8qRVe6KOyLZAlGfdaeybxe7BzSAWNGZJrTENhA71aabcP+ulqJIL0
-4riT+KGokcsgKsXQIuDznoFsX9PsH1sysjnWmlC7LBL/8Kzm5/AOsSRKC4uC+o/V
-V5WZfrnXLXBOxb4jHKib9RK+Np6hAjdeZQZubUbsp2QXPTbKrgz4nBQiUzZTR4wv
-LVZiKmWRGs6mE9P/7XmM8hvjEjZh4fGjK1lvyEBsB3p/lJndbgm3AtcLDHw0xZ/G
-tE2bUg7jvaKfPxosjb31zQAYl4MLUc21yuX2M4RLTLawAjaS+Zw=
-=B8Uh
+iQIzBAEBCgAdFiEEuFEN/pHHvsaihC9tsTCxWQP0jVkFAmskIL4ACgkQsTCxWQP0
+jVmTiA/9GWJ70+sfqXpPcy7tGwhCeYv7Z6HsnrU1f5Uh7WAvMtnrg9DLgyBw/0ah
+jT7QfNNiyk8ZSYoO4gyrdodI5cqSHsx03SkKCji547Mtthp2cJ0IR3L+kkkBFn26
+tZDYNtMl6EleQUGMOhaImWHS7Mq4PILnTa6iNfFiYczWCZna+4a8b2wtKRaJagrs
+poguOtVhJiMSOwrEplxqG454fx97e/QJjIfuomE/6urdNnRHLdi64g6RMI3R9IAQ
+uzKjUnFMfKjWuY6XHgbSn8LOmIj642fCpYiE437cISHIUsUKYfJBnbRRLk4uola1
+vuIjMS904yok5ODcdddicmYhmT2uZgGlbw70jQILX1agFnd42OMjizhJZk+c3Vww
+jm1WQhOuqZPDz0hRVnzoJczgMYgdItJoyMeqWi7f5SWj2EGrtal1BjcErbYlKkRy
+niE0maMMBz7M7C11w3E8ud1Vda1VZk5JYpvuRRc0vOMh7KZRmUzWe+HoHEWCULKw
+OdwpVKZhCMWnxJf8y5t3EBc/AqMlHR33C/l9/VtG8a0uysSS5Mouv6evYMhYNWSy
+sYoJRwZ5XEaAykRiE2U87CCjIhz0sRHSH6SeXhnHe0RFRIl30baTESmxwg0UPXgY
+pUqiHkmKMJcn9Ywch6HRc9rx4YhFQxFN5vUdc/t4Xn7LClKuCis=
+=tG3u
 -----END PGP SIGNATURE-----
