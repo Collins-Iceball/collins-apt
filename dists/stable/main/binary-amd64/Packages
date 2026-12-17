@@ -1,0 +1,47 @@
+Package: lordos-databases
+Version: 0.8.10.1
+Architecture: amd64
+Maintainer: LordOS <lord.basex@gmail.com>
+Installed-Size: 152
+Depends: lordos (= 0.8.10.1), libc6 (>= 2.38), libssl3t64 | libssl3
+Replaces: lordos (<< 0.8.10.1)
+Breaks: lordos (<< 0.8.10.1)
+Homepage: https://github.com/lordbasex/LordOS
+Priority: optional
+Section: database
+Filename: pool/main/l/lordos-databases/lordos-databases_0.8.10.1_amd64.deb
+Size: 50288
+SHA256: 0a14d978a9c66d85ffc4cdcdf67763bf391ac133d2d122703eb4f30161a5843b
+SHA1: 54e4f29e4a3d5c401220bd1d9270914024690be6
+MD5sum: 0576351e133388c798b525e4e2a8d6ff
+Description: Databases for LordOS: a MySQL and MariaDB client
+ lord-sql, the program behind LordOS's Databases app: each connection to a
+ MySQL or MariaDB server runs in its own sandboxed process, with TLS and the
+ server's authentication handled there. The app is part of the LordOS desktop;
+ without this package it offers it from the Store. Removing it keeps the
+ favorites and their passwords.
+
+Package: lordos-machines
+Version: 0.8.10.1
+Architecture: amd64
+Maintainer: LordOS <lord.basex@gmail.com>
+Installed-Size: 3208
+Depends: lordos (= 0.8.10.1), libc6 (>= 2.38), libsystemd0, qemu-system-x86, ovmf, qemu-system-modules-opengl, qemu-utils, passt, virtiofsd, swtpm, virgl-server
+Replaces: lordos (<< 0.8.10.1)
+Breaks: lordos (<< 0.8.10.1)
+Homepage: https://github.com/lordbasex/LordOS
+Priority: optional
+Section: admin
+Filename: pool/main/l/lordos-machines/lordos-machines_0.8.10.1_amd64.deb
+Size: 971676
+SHA256: 1b3c1b925177fcc31bb46603ddf598c84bde3f995f73e0d902e3e02034870231
+SHA1: 6edf10e4c2c4364afcb169808621ed1d8ec307e3
+MD5sum: 5fbac0bd8ecf57f12275599bd638a40b
+Description: Machines for LordOS: other operating systems in windows
+ The programs of LordOS's Machines app: lord-vm, which supervises each virtual
+ machine in its own sandbox, lord-vmdisplay, which carries its picture, sound
+ and input, the machines command, the guest tools discs and the download
+ catalog. QEMU and what a machine of this architecture runs on come with it.
+ The app is part of the LordOS desktop; without this package it offers it from
+ the Store. Removing it keeps the machines in the Machines folder.
+
