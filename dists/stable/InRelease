@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: CollinS
+Label: CollinS
+Suite: stable
+Codename: stable
+Date: Thu, 17 Dec 2026 08:53:27 UTC
+Architectures: amd64
+Components: main
+Description: CollinS updates for Debian 13 (trixie)
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ 8dc5aea5b03dff8595f096f9e368e888 32 main/binary-amd64/Packages.xz
+ 0033abe6cf1a365fc87814254d990c73 135 main/binary-amd64/Release
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ 9746882f4236fa1c3a8f86be2f1d9c46680c0b10 32 main/binary-amd64/Packages.xz
+ e66a1538b7863c799dffc280eabc0a6d925d613c 135 main/binary-amd64/Release
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275 32 main/binary-amd64/Packages.xz
+ 53c4e090358c56b02d8503c81cc5f140290b137af2b9357bbc16188d2987b6ee 135 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEuFEN/pHHvsaihC9tsTCxWQP0jVkFAmsjoxAACgkQsTCxWQP0
+jVmGKQ/+Py2E5ZyLsVHYGemxldtGmm3gXLFxBn/o0AgdqDsAxi1N++doCVePrJei
+QVQ63JJUC1il2U8ddKiuPf4prREr46/8Ck4Ck5EQsoRYSgmtFUue5FoyRPfMWETN
+xspAKzNNCQcsnzLya/ZDaDXlP6VXJyy3d9N9u96wfjDQ+bpaMbfehPUcAwSVl87f
+bzP5gA1RtS7iaTJLjkfTL4ZqAoG7fiqbO7IGr7uOUsBK1dF/qBHS5Qd/GNK1gjhB
+L+0iJTZ3piXWeEIeSMzpiiiM7lRe0FBM1G4hvE5Lz0c7zkdxO00XfjzpEk4TOHlc
+xXOJytM7O+ueENugPcez4GOqvf267fkdNRMGxjP4JFvFdFOE9wy0FRfDRdInw7O2
+EQOLWoyd5Ye8qRVe6KOyLZAlGfdaeybxe7BzSAWNGZJrTENhA71aabcP+ulqJIL0
+4riT+KGokcsgKsXQIuDznoFsX9PsH1sysjnWmlC7LBL/8Kzm5/AOsSRKC4uC+o/V
+V5WZfrnXLXBOxb4jHKib9RK+Np6hAjdeZQZubUbsp2QXPTbKrgz4nBQiUzZTR4wv
+LVZiKmWRGs6mE9P/7XmM8hvjEjZh4fGjK1lvyEBsB3p/lJndbgm3AtcLDHw0xZ/G
+tE2bUg7jvaKfPxosjb31zQAYl4MLUc21yuX2M4RLTLawAjaS+Zw=
+=B8Uh
+-----END PGP SIGNATURE-----
