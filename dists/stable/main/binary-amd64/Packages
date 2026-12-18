@@ -1,18 +1,3 @@
-Package: collins-update-test
-Version: 1.1
-Architecture: all
-Maintainer: Collins-Iceball <obicollins673@gmail.com>
-Priority: optional
-Section: misc
-Filename: pool/main/c/collins-update-test/collins-update-test_1.1_all.deb
-Size: 748
-SHA256: a47a3eb4eddd265793b3909fdade061f3e6e5d28541beedaf2054af6b63f12bf
-SHA1: bdbc5d79fae4375247c667cfc50705c5872b0265
-MD5sum: 2ada7c10f4c4abe8a9564c918ff32d4f
-Description: Test package for the CollinS update repository
- Safe to remove. Installing and upgrading it proves that CollinS receives
- packages from collins-apt. It contains one text file and nothing else.
-
 Package: lordos-databases
 Version: 0.8.10.1
 Architecture: amd64
