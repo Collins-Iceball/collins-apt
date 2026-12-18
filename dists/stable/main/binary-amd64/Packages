@@ -1,14 +1,14 @@
 Package: collins-update-test
-Version: 1.0
+Version: 1.1
 Architecture: all
 Maintainer: Collins-Iceball <obicollins673@gmail.com>
 Priority: optional
 Section: misc
-Filename: pool/main/c/collins-update-test/collins-update-test_1.0_all.deb
+Filename: pool/main/c/collins-update-test/collins-update-test_1.1_all.deb
 Size: 748
-SHA256: c9430b25ddc5b094d4413f5018d652cc6719c455c1a2cefaea8118421c14723d
-SHA1: 0a10dca6dbfe7cbb444791b568f033893c099e0d
-MD5sum: 9300337d516a716198684f5cd24e6bb9
+SHA256: a47a3eb4eddd265793b3909fdade061f3e6e5d28541beedaf2054af6b63f12bf
+SHA1: bdbc5d79fae4375247c667cfc50705c5872b0265
+MD5sum: 2ada7c10f4c4abe8a9564c918ff32d4f
 Description: Test package for the CollinS update repository
  Safe to remove. Installing and upgrading it proves that CollinS receives
  packages from collins-apt. It contains one text file and nothing else.
