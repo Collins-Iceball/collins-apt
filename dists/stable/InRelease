@@ -5,38 +5,38 @@ Origin: CollinS
 Label: CollinS
 Suite: stable
 Codename: stable
-Date: Fri, 18 Dec 2026 22:33:27 UTC
+Date: Sat, 19 Dec 2026 13:55:38 UTC
 Architectures: amd64
 Components: main
 Description: CollinS updates for Debian 13 (trixie)
 MD5Sum:
- d71a738995b5efc4152ee7b07a7ba3f2 2181 main/binary-amd64/Packages
- d6daacc0867e8329c727d9b72b81e853 1018 main/binary-amd64/Packages.gz
- 29d773e58b2b6311a6794fcafa9d700f 1096 main/binary-amd64/Packages.xz
+ b532ef7311fa405ae453af8f53be71ad 2715 main/binary-amd64/Packages
+ a24f54d315d815a2d95b4dcb6e8af4bb 1246 main/binary-amd64/Packages.gz
+ 4827650fa33b438dd9fa0f0fc500dd1a 1324 main/binary-amd64/Packages.xz
  0033abe6cf1a365fc87814254d990c73 135 main/binary-amd64/Release
 SHA1:
- 0177d04ffe17410505cf1eafa666a72c46e564bf 2181 main/binary-amd64/Packages
- 63a43849f6ec9ee44bb59edeb8823d6444dcb248 1018 main/binary-amd64/Packages.gz
- 7b916264489805b6e4900a2d9ef0ee2b583601ad 1096 main/binary-amd64/Packages.xz
+ 8ddcf85490c7e83f6031675b0d61bae009167967 2715 main/binary-amd64/Packages
+ e59ef241e6a625f89d49ea4a617e5183a9c1336c 1246 main/binary-amd64/Packages.gz
+ 515ece1acac907c60f3e3aabad9541d83411d616 1324 main/binary-amd64/Packages.xz
  e66a1538b7863c799dffc280eabc0a6d925d613c 135 main/binary-amd64/Release
 SHA256:
- 8d70c885594d03fd77152eeab7e2897aa8338e6320dea810467e8c79c445e795 2181 main/binary-amd64/Packages
- 853928890094e65d04de9b08fb6ddab78688033ce96eae1f0cddfb70a9502e6b 1018 main/binary-amd64/Packages.gz
- 8818e4acbd9ffe6a0e69795573bcdf1bbc857a902aaa5912bcb4feaa6cd6de01 1096 main/binary-amd64/Packages.xz
+ 0067c938d0bd5b0bd4ac65931aada61c25c68bd700c2683133d57c2a40e1d4bb 2715 main/binary-amd64/Packages
+ ea35c1dac633d5e647d761acb23b57b4d37b7693b65b9b881c7c0e90253b994f 1246 main/binary-amd64/Packages.gz
+ 5037c65c95783952732673a09cb56ff93a6a97f2abc21c76e69ad4ddb836b91a 1324 main/binary-amd64/Packages.xz
  53c4e090358c56b02d8503c81cc5f140290b137af2b9357bbc16188d2987b6ee 135 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEuFEN/pHHvsaihC9tsTCxWQP0jVkFAmsltLgACgkQsTCxWQP0
-jVm8rA/+MTVf5qOeTY91bRIdEEqLD3FJPuhTDGbXiXFAxxhL139UCYvCfYqI557L
-PTIicgOiMXHhXJLt6rYGB/iBPzR1n0kO489B/w5tns31HDFvUYE1J46cSxZbm1p7
-6GEz7NYXM/Ncu5A2E+hn7fCK0otjqw1pPTMpYrIBUVnCYdiNF8lk5+SvTac+b6li
-cVBbP4P5Tj5v68uC1zC8I0Hs0h3iVAMREs+xMNf9D7KKO+VcJq+wnIvvbdLmCJIc
-WDzBYUE8GmLR4j0rCUF4HCfsHtrIfSIDuPSLfGYLZXBoCy1R/A5pxZwB4JcpUXTC
-GIffOYPJOpn09ZgENDQIKKzfLcG97Gopu6UC0bqZr0F9EX45PFl7s8uj3otUXAfI
-W4DRUhgvuypLu6EAYNYoKcebLYQfzlvMom6tjQ6rGQr6CKpikoVKCHHF3W6DQn8Q
-08RJphAd8aqK0nIJ9JL4iKug8LKHMSxPfPn1bRiTiR9/g0UQSWO0hK9TjmlFgQnp
-jyuJttC5BXXY46p79kSyBtfOe8qFkAc2vNS5VMqa/Det3tJAZq94hY8ORX0gcGN5
-ioHsT7j3SmHiXF92ItKp/xHQEUjdpmnxLnhIuy6Z4/vdoGMGc4kwfMUPSUuCL3mt
-YL6zdbIbLMbqvxk/cYqDe71corpqx6vvsHKNM7fYTtziPcafz3I=
-=PPJn
+iQIzBAEBCgAdFiEEuFEN/pHHvsaihC9tsTCxWQP0jVkFAmsmjNsACgkQsTCxWQP0
+jVlYqBAAjZMcfUAmJbY4BdK0sklsVuKuLMJm9KqLUosZikrcHTlf1h0JLFhJPSBR
+VUP8byZnteJ5604pWw7Q64NBFxRluIdCTGItbW3WhLcbuUwdxsqnaddNLWZPgF1Q
+WfxZTCjOYfJNqtUVzHEx4RHMPHmUEysLHceuuSPHvlE0pa3tuUiUEvVWBPh4Nj62
+2iS4OWPwD/zYUJm3ANsCQ6Zgp4c7vIqr7ynRD9qPvNLThGX6ab4AWJ4ZTQVxP1A4
+IWw8Ta7+AvqyYBGHyFdaP4y0Qzt06px1D/jY8/JsiuURVrVnruTHrqm1nbmgFDMZ
+olT3P4snO2124FVEKEz//pR0XQJ7zbeNo5Q1Q7WFByhPeOqTYQyt4z9Q0bpMWwht
+VZuXFyGixOF5P2WLSWnjRycnfXqNaoQIvlrSA1RkeDUC61bh9SCThM/ra0MbAV8B
+2M2U46UCBZ6I8Fywu4iFQFlzc9wObFzk7vlpkgLtD5SzLIN2xPtQ4H7RUXcrohMk
+Ohh3p+iGaRrnu+E4YSENRIJ7himovxQVB39DfSXWbY2ONjZc91yZgX7o+yqpdQl+
+t1DV7KTegnrcLcQ4QzL8ngx2OCZc1mEgx5JDk2juBQT5ZA8Leflxxvpyh6DaFqMK
+CdRkNkodUFB/LbvYjkfb8kBsTARyFvpepDAZM+Iz4wcON72vYOk=
+=BowE
 -----END PGP SIGNATURE-----

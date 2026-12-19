@@ -1,3 +1,18 @@
+Package: collins-branding
+Version: 1.1.0
+Architecture: all
+Maintainer: CollinS <noreply@collins-os.netlify.app>
+Homepage: https://collins-os.netlify.app/
+Priority: optional
+Section: misc
+Filename: pool/main/c/collins-branding/collins-branding_1.1.0_all.deb
+Size: 960
+SHA256: ecd1e4d7db2f71e2dd4388c230f6a39f023747c8ecedb8255555bc74eab26366
+SHA1: 377c2825bed46677381e9b78e1565d2bb248d712
+MD5sum: 49d050ee2fcb0d3d457445c350da0390
+Description: CollinS branding details
+ Adds the CollinS website address to the system's os-release file.
+
 Package: lordos-databases
 Version: 0.8.10.1
 Architecture: amd64
