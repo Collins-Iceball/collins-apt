@@ -2,22 +2,22 @@ Origin: CollinS
 Label: CollinS
 Suite: stable
 Codename: stable
-Date: Sat, 19 Dec 2026 14:52:46 UTC
+Date: Sat, 26 Dec 2026 18:41:37 UTC
 Architectures: amd64
 Components: main
 Description: CollinS updates for Debian 13 (trixie)
 MD5Sum:
- 5c484baebc2c5d0219e3e72281773c5b 2800 main/binary-amd64/Packages
- bed2a9382bb5baebc4c9edba296307b0 1285 main/binary-amd64/Packages.gz
- 4beaf122ceb811a603526607ff5101a8 1368 main/binary-amd64/Packages.xz
+ 0f00fa068f1a3c7ec7b7f23518c2f6aa 3467 main/binary-amd64/Packages
+ 46dc1d14f83d8b344fd1a66dd72de7aa 1534 main/binary-amd64/Packages.gz
+ f769cf35e3cbe852c83496b264cd06c1 1612 main/binary-amd64/Packages.xz
  0033abe6cf1a365fc87814254d990c73 135 main/binary-amd64/Release
 SHA1:
- 7e512620f0fb015e26d87f13b5cf4567acfa9167 2800 main/binary-amd64/Packages
- 170234effdc52f8c6c961a841a8842d99acc2a68 1285 main/binary-amd64/Packages.gz
- d6722c04692b5b00281601c818ed7323fb377b7e 1368 main/binary-amd64/Packages.xz
+ e1024c964a02af4473bd48a3c8094de649c1540c 3467 main/binary-amd64/Packages
+ 71d2516a1c2b5b07088847f66446bfbdff14a4c6 1534 main/binary-amd64/Packages.gz
+ 30185b5521c0020431f84b5d8a5a442ee499dcc7 1612 main/binary-amd64/Packages.xz
  e66a1538b7863c799dffc280eabc0a6d925d613c 135 main/binary-amd64/Release
 SHA256:
- 4af52097af7c01990ef868caa647bf5623f4d06344ff88c2b91feb89eb959a34 2800 main/binary-amd64/Packages
- 59e8c36f6682bf6f3bbe9e9878550ae17b9486f248130cc66a37791623aa014a 1285 main/binary-amd64/Packages.gz
- 00ee4d4a7b1e4148a2f3a2b256f86b49c24168f2da1255e2ad8f13198788e3cc 1368 main/binary-amd64/Packages.xz
+ 037bd0842128f55821fb6b94cf6a3629c13299d9967645d401d7f5663d27c574 3467 main/binary-amd64/Packages
+ 48db9928ae2dfdd85d8ee55a289c3119d18bd4a3e5654fba533d6b1eeae948c0 1534 main/binary-amd64/Packages.gz
+ f3e82d97c5fb81ddd1a3c3cdbcdefb43377f87be1767117c2272abe38b8855f6 1612 main/binary-amd64/Packages.xz
  53c4e090358c56b02d8503c81cc5f140290b137af2b9357bbc16188d2987b6ee 135 main/binary-amd64/Release

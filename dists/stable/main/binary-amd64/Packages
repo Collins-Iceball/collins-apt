@@ -14,6 +14,23 @@ Description: CollinS branding and app source settings
  Adds the CollinS website address to the system's os-release file and lets
  the CollinS Store install the web engine used by web apps.
 
+Package: collins-osdrive
+Version: 1.0.0
+Architecture: all
+Depends: bindfs, fuse3, udev, systemd
+Maintainer: CollinS <noreply@collins-os.netlify.app>
+Homepage: https://collins-os.netlify.app/
+Priority: optional
+Section: admin
+Filename: pool/main/c/collins-osdrive/collins-osdrive_1.0.0_all.deb
+Size: 2772
+SHA256: 6b2b596636bf732446f64e3ca19a3e6898d55135d5497f5ec8302344a00cfd22
+SHA1: 77dfa283a806f73e88121ca282ee65875ea7912a
+MD5sum: 7160c915f4477b908f51658207507d18
+Description: other Linux installations in Files, read and write
+ Shows ext4 drives that hold an operating system in Files for the
+ administrator, without changing any owner or permission on the drive.
+
 Package: lordos-databases
 Version: 0.8.10.1
 Architecture: amd64
