@@ -1,15 +1,16 @@
 Package: collins-branding
-Version: 1.2.0
+Version: 1.3.0
 Architecture: all
 Maintainer: CollinS <noreply@collins-os.netlify.app>
+Depends: collins-osdrive (>= 1.0.0)
 Homepage: https://collins-os.netlify.app/
 Priority: optional
 Section: misc
-Filename: pool/main/c/collins-branding/collins-branding_1.2.0_all.deb
-Size: 1244
-SHA256: f25646b5f484d0f08c4eb79ddaa761888b8c604aa8a54dc5e76654522b65672c
-SHA1: 30538b840f5a113d6dceb4cc1cb1c85df0502c3f
-MD5sum: e993af6f005954f99efefe69c755a7eb
+Filename: pool/main/c/collins-branding/collins-branding_1.3.0_all.deb
+Size: 1260
+SHA256: ff0d71d50e17865a6193d104c91dd3443a7ac78216e0519a6e308681d87f1ea1
+SHA1: 117b8e46bb8c7b3f67f5c5e16a7da8dff7bacf14
+MD5sum: 06de7d8b36f9be38d0be2e472b2020d1
 Description: CollinS branding and app source settings
  Adds the CollinS website address to the system's os-release file and lets
  the CollinS Store install the web engine used by web apps.
