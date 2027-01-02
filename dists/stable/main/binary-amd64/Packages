@@ -1,19 +1,36 @@
 Package: collins-branding
-Version: 1.8.0
+Version: 1.9.0
 Architecture: all
 Maintainer: CollinS <noreply@collins-os.pages.dev>
-Depends: collins-osdrive (>= 1.0.0), fastfetch
+Depends: collins-osdrive (>= 1.0.0), collins-nvgpu (>= 1.0.0), fastfetch
 Homepage: https://collins-os.pages.dev/
 Priority: optional
 Section: misc
-Filename: pool/main/c/collins-branding/collins-branding_1.8.0_all.deb
-Size: 3004
-SHA256: 0ca87b370e6dc77dd34934789081f742da98a2f65e3a39e3ed76b8b5b84bd714
-SHA1: 86a72f8c21bd5d2bea3649b307d720eb5abe8402
-MD5sum: 2caff65e792a80e19c1768aab990e975
+Filename: pool/main/c/collins-branding/collins-branding_1.9.0_all.deb
+Size: 2996
+SHA256: 1608bf77c2599ea720736159131d8f72186b7324b09e72e60d4e0ef51fa90357
+SHA1: 3e1f360b3c20c9a02c7b959f90e2ef2708a285aa
+MD5sum: b8a6ee1fbf072cb99f62280b2bd8e831
 Description: CollinS branding and app source settings
  Adds the CollinS website address to the system's os-release file and lets
  the CollinS Store install the web engine used by web apps.
+
+Package: collins-nvgpu
+Version: 1.0.0
+Architecture: amd64
+Maintainer: CollinS <noreply@collins-os.pages.dev>
+Depends: libc6 (>= 2.38)
+Homepage: https://collins-os.pages.dev/
+Priority: optional
+Section: misc
+Filename: pool/main/c/collins-nvgpu/collins-nvgpu_1.0.0_amd64.deb
+Size: 36160
+SHA256: bd33d0aaed86ff48b03fa4c3c1824b0a1029180b77cfb2254bad3df2579ab788
+SHA1: d839eb66db44ace3ee695ff3cefe46b988d87ef5
+MD5sum: 4c63c541a63e226015e8d4b68a1b1554
+Description: NVIDIA readings for CollinS Monitor
+ The helper behind Monitor's GPU page. It loads the NVIDIA library that
+ matches the loaded kernel driver.
 
 Package: collins-osdrive
 Version: 1.0.0
